@@ -1,2 +1,2 @@
 # git-basics
-all the basic commands in used git
+Mumbai Indians is the best cricket team
